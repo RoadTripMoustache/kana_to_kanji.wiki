@@ -1,5 +1,5 @@
 1. Glossaire -> aucune dependance et nous permets d'avoir les kanji présenté quelque part
-2.
+2. Niveau d'apprentissage
   a. Niveau d'apprentissage d'un kana, kanji, mot de vocabulaires
   b. Mise en place des mots de vocabulaires (en soit c'est presque le même système que les kanjis)
 3. Quiz v2 ajout de questions a choix multiple (necessaire pour les kanji), traduction d'un kanji/mot de vocabulaires
