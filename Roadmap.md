@@ -16,6 +16,6 @@
   - Pour les leçons (questions randoms de chaque niveau jusqu'à ce que ça bloque)
   - Pour les kanjis (un kanji random par niveau jusqu'à ce que ça bloque)
 7. Leçons
-  a. Ajout leçons
-  b. Création parcours
-  c. Mise en place du SRS associé aux leçons (débloquage du vocabulaire / kanji)
+  - Ajout leçons
+  - Création parcours
+  - Mise en place du SRS associé aux leçons (débloquage du vocabulaire / kanji)
