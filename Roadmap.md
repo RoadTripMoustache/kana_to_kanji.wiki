@@ -21,9 +21,9 @@ CLOSED BETA
    1. Pour les leçons (questions randoms de chaque niveau jusqu'à ce que ça bloque)
    1. Pour les kanjis (un kanji random par niveau jusqu'à ce que ça bloque)
 1. Leçons
-  a. Ajout leçons
-  b. Création parcours
-  c. Mise en place du SRS associé aux leçons (débloquage du vocabulaire / kanji)
+   1. Ajout leçons
+   1. Création parcours
+   1. Mise en place du SRS associé aux leçons (débloquage du vocabulaire / kanji)
 ***
 
 OPEN BETA
