@@ -1,4 +1,6 @@
 1. Glossaire -> aucune dependance et nous permets d'avoir les kanji présenté quelque part
+   1. Kanji
+   1. Vocabulaire
 1. Niveau d'apprentissage
    1. Niveau d'apprentissage d'un kana, kanji, mot de vocabulaires
    1. Mise en place des mots de vocabulaires (en soit c'est presque le même système que les kanjis
@@ -24,6 +26,7 @@ CLOSED BETA
    1. Ajout leçons
    1. Création parcours
    1. Mise en place du SRS associé aux leçons (débloquage du vocabulaire / kanji)
+
 ***
 
 OPEN BETA
