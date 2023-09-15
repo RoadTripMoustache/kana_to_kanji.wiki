@@ -16,7 +16,7 @@ CLOSED BETA
    1. Quiz level 
       1. easy -> QCM pour tout
       1. normal -> QCM uniquement pour les questions de trad (vers japonais)
-      1. hard tout a tapper (impossible pour le moment ou du moins j'ai pas encore d'idée de comment le réaliser proprement)
+      1. hard tout a tapper (impossible pour le moment ou du moins j'ai pas encore d'idée de comment le réaliser proprement) <- A voir si on le fait vraiment car ça peut être frustrant vu le nombre de significations/lectures possibles pour un mot
    1. Quiz length
    1. Quiz type choisir parmi: vers romaji, vers japonais, trad, auto (un mix)
 1. Onboarding pour déterminer le niveau
