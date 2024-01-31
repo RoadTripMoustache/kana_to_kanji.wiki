@@ -1,3 +1,86 @@
+# Missing features
+
+## App (by page)
+
+### Quiz (practice)
+
+- Landing page:
+  - _Auto quiz_: generate a quiz based on current spaced learning
+    - Select the length of the quiz
+    - Quiz generation
+  - Quiz suggestion
+  - Saved quiz
+- Build quiz:
+  - Complete create:
+    - Update current "select topics" to support kanji & vocabulary
+    - Settings:
+      - Number of questions
+      - Types of questions
+    - Save quiz
+- Start quiz:
+  - Difficulty level (adjust quantity of new words if spaced learning)
+  - Topic if available
+- Type of questions:
+  - Drawing exercise
+  - Multiple choice
+  - Word association
+  - Write/translate one word (by the way we could use the same thing as Duolingo: multiple boxes with word on it, and the user arrange/select the correct one)
+  - Write/translate sentences
+- End of quiz (recap):
+  - Update knowledge level
+  - Update current quiz recap to display knowledge level changes
+- Post end of quiz:
+  - Streak update
+  - Ads
+
+### Glossary
+
+- Drawing animation
+- TTS:
+  - Missing iOS
+- Display knowledge level
+- Drawing exercise
+- Examples section in Details (missing data)
+- Groups (missing group in kanji and vocabulary data)
+
+### Profile
+
+- Account:
+  - Login
+  - Log out
+  - Avatar maker ([example](https://pub.dev/packages/fluttermoji)
+  - Delete account
+- Achievements
+- Streak
+- Display global knowledge level
+
+### Settings 
+
+- TTS:
+  - Multiple voices
+
+### Learn
+
+TDB
+
+## API / data
+
+- Security
+- Account
+  - login user
+  - update user settings
+  - retrieve user settings
+- Kanji:
+  - Add endpoints to retrieve drawing specs
+- Data:
+  - What happens if we remove or update a line? How is it shown in the response?
+  - Fix vocabulary & kanji meanings array
+  - Add groups to kanji & vocabulary
+
+---
+
+## Old roadmap
+
 1. Glossaire -> aucune dependance et nous permets d'avoir les kanji présenté quelque part
    1. Kanji
    1. Vocabulaire
