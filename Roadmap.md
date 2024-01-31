@@ -1,6 +1,12 @@
 # Missing features
 
-## App (by page)
+## Application
+
+### General
+
+- New version available
+- On boarding
+- What's new
 
 ### Quiz (practice)
 
