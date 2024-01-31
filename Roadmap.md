@@ -70,6 +70,9 @@ TDB
   - login user
   - update user settings
   - retrieve user settings
+  - Kana, kanji, vocabulary:
+    - Add the knowledge level of the user for this
+    - Add current spaced learning level
 - Kanji:
   - Add endpoints to retrieve drawing specs
 - Data:
