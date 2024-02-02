@@ -42,8 +42,6 @@
 ### Glossary
 
 - Drawing animation
-- TTS:
-  - Missing iOS
 - Display knowledge level
 - Drawing exercise
 - Examples section in Details (missing data)
